@@ -1,0 +1,18 @@
+{
+    "name": "playwright-js-automation",
+    "version": "1.0.0",
+    "description": "Simple, production-ready Playwright Web + API automation framework (JavaScript, Page Object Model)",
+    "type": "module",
+    "scripts": {
+        "test": "playwright test",
+        "test:headed": "playwright test --headed",
+        "test:debug": "playwright test --debug",
+        "report": "playwright show-report"
+    },
+    "devDependencies": {
+        "@playwright/mcp": "^0.0.79",
+        "@playwright/test": "^1.48.0",
+        "dotenv": "^16.4.5"
+    },
+    "license": "UNLICENSED"
+}
